@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+type: software
+title: "BuenOsos vs MalOsos (fenyflow): juego didáctico de riesgo país, DRP y BCP"
+abstract: >-
+  Juego didáctico por equipos para modelar riesgo país, fallas en cascada, modelo de adversario y tail risk, destacando el papel del DRP (Disaster Recovery Plan) y el BCP (Business Continuity Plan). Implementación web con backend, frontend y pruebas E2E.
+authors:
+  - family-names: "Velazquez Juarez"
+    given-names: "Omar Francisco"
+    orcid: "https://orcid.org/0009-0000-0741-7237"
+repository-code: "https://github.com/ovelazquezj/buenosos_vs_malosos"
+version: "1.0.0"
+license: MIT
+keywords:
+  - "serious game"
+  - "risk management"
+  - "disaster recovery"
+  - "business continuity"
+  - "cybersecurity education"

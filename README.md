@@ -3,7 +3,7 @@
 **Juego didáctico por equipos para modelar riesgo país, fallas en cascada, modelo de adversario y tail risk, destacando el papel de DRP (Disaster Recovery Plan) y BCP (Business Continuity Plan).**
 
 **Autor:** Mtro. Omar Francisco Velazquez Juarez <ovelazquezj@gmail.com>
-**Licencia:** [Creative Commons BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+**Licencia:** código [MIT](LICENSE); reglas y set de cartas [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 
 ---
 
@@ -236,9 +236,9 @@ Ver [`REGLAS.md`](REGLAS.md) para las reglas completas con:
 
 ## Licencia
 
-El **código fuente** de esta implementación web (fenyflow) se distribuye bajo [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/).
+El **código fuente** de esta implementación web (fenyflow) se distribuye bajo la [licencia MIT](LICENSE).
 
-Las **reglas del juego y el set de cartas** (contenidos en `REGLAS.md`) también son CC BY 4.0.
+Las **reglas del juego y el set de cartas** (contenidos en `REGLAS.md`) son CC BY 4.0.
 
 Atribución requerida:
 > "BuenOsos vs MalOsos — Reglas y set de cartas (CC BY 4.0). Autor: **Mtro. Omar Francisco Velazquez Juarez** (ovelazquezj@gmail.com). Implementación web: fenyflow."

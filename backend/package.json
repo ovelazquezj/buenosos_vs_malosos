@@ -10,7 +10,7 @@
   },
   "keywords": ["game", "buenosos", "malosos", "cybersecurity"],
   "author": "Developer-FRD01",
-  "license": "CC-BY-4.0",
+  "license": "MIT",
   "dependencies": {
     "better-sqlite3": "^9.4.3",
     "cors": "^2.8.5",
