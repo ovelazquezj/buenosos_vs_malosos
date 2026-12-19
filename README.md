@@ -1,5 +1,7 @@
 # fenyflow
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25428004.svg)](https://doi.org/10.5281/zenodo.25428004)
+
 **Juego didáctico por equipos para modelar riesgo país, fallas en cascada, modelo de adversario y tail risk, destacando el papel de DRP (Disaster Recovery Plan) y BCP (Business Continuity Plan).**
 
 **Autor:** Mtro. Omar Francisco Velazquez Juarez <ovelazquezj@gmail.com>
