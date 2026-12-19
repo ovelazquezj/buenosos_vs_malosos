@@ -1,1 +1,5 @@
 node_modules/
+
+# Salidas de compilacion y base de datos local (se generan al ejecutar)
+backend/dist/
+backend/data/*.db
